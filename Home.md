@@ -4,3 +4,6 @@ To test the containers, use[dgoss](https://github.com/aelsabbahy/goss/tree/maste
 
 
 A tangential thought: [bazel](https://bazel.build/) or [waf](waf.io) seem interesting for running user code on the execution nodes.
+
+
+Instructions to push the docker images: [docker push](https://docs.docker.com/docker-cloud/builds/push-images/)
