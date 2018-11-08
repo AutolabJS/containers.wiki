@@ -7,3 +7,13 @@ A tangential thought: [bazel](https://bazel.build/) or [waf](waf.io) seem intere
 
 
 Instructions to push the docker images: [docker push](https://docs.docker.com/docker-cloud/builds/push-images/)
+
+In our case, the instructions used were:
+```
+docker pull mysql:5.7.4
+docker tag mysql:5.7.4 autolabjs/mysql:5.7.4
+docker push autolabjs/mysql:5.7.4
+docker pull gitlab/gitlab-ce:10.1.4-ce.0
+docker tag gitlab/gitlab-ce:10.1.4-ce.0 autolabjs/gitlab-ce:10.1.4-ce.0
+docker push autolabjs/gitlab-ce:10.1.4-ce.0
+```
